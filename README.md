@@ -27,7 +27,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/ranga-mcmil/console-weather-app.git
-cd SkyCast
+cd console-weather-app
 ```
 
 Build the application:
