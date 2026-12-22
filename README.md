@@ -26,7 +26,7 @@ SkyCast fetches current weather conditions and a five-day forecast using the Ope
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ranga-mcmil/console-weather-app.git
 cd SkyCast
 ```
 
