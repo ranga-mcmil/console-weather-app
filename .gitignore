@@ -1,0 +1,28 @@
+.DS_Store
+/.build
+/Packages
+xcuserdata/
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+
+# Swift build output
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Xcode leftovers, if ever generated
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
